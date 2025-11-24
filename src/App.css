@@ -1,0 +1,24 @@
+/* App.css */
+
+/* WICHTIG: Wir nutzen Tailwind CSS für das Design.
+   Deshalb setzen wir hier nur sicherheitshalber die Standard-Styles von Vite zurück.
+   
+   Falls du vorher hier Code hattest (wie "text-align: center" oder "max-width"), 
+   hat das das Layout der App kaputt gemacht.
+*/
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left; /* Verhindert, dass alles zentriert wird */
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f1f5f9; /* Eine Fallback-Farbe (slate-100), falls Tailwind kurz lädt */
+}
